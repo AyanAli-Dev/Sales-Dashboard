@@ -13,6 +13,5 @@ Python, Django, MySQL, HTML, CSS, JavaScript, Bootstrap, Chart.js
 
 ## Status
 ## Status
-🚧 Day 1 - Setup Completed
-
+🚧 Day 2 - Dashboard Home Page Completed
 © 2026 Sales Dashboard - All Rights Reserved
