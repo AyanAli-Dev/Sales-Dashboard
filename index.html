@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Sales Dashboard</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body class="bg-light">
+<div class="d-flex">
+<div class="bg-dark text-white p-4" style="width:220px; min-height:100vh">
+<h3>📊 SalesDash</h3>
+<p>Dashboard</p>
+<p>Orders</p>
+<p>Products</p>
+<p>Customers</p>
+<p>Reports</p>
+</div>
+<div class="flex-grow-1 p-4">
+<h2>Sales Overview</h2>
+<p class="text-muted">Welcome back, Ayan Ali</p>
+<div class="row mt-4">
+<div class="col-md-3"><div class="card p-3 shadow"><small>Total Sales</small><h3>Rs. 1,25,000</h3><span class="text-success">↑ 12% from last month</span></div></div>
+<div class="col-md-3"><div class="card p-3 shadow"><small>Total Orders</small><h3>1,250</h3><span class="text-success">↑ 8% from last month</span></div></div>
+<div class="col-md-3"><div class="card p-3 shadow"><small>Total Customers</small><h3>850</h3><span class="text-success">↑ 15% new</span></div></div>
+<div class="col-md-3"><div class="card p-3 shadow"><small>Revenue</small><h3>Rs. 95,000</h3><span class="text-danger">↓ 2% refund</span></div></div>
+</div>
+<div class="row mt-4">
+<div class="col-md-8"><div class="card p-3 shadow"><h5>Monthly Sales Chart</h5><canvas id="salesChart"></canvas></div></div>
+<div class="col-md-4"><div class="card p-3 shadow"><h5>Top Products</h5><p>1. iPhone 17 - 120 Sold</p><p>2. MacBook Pro - 85 Sold</p><p>3. Apple Watch - 70 Sold</p><p>4. AirPods - 60 Sold</p></div></div>
+</div>
+<div class="card p-3 shadow mt-4">
+<h5>Recent Orders</h5>
+<table class="table"><tr><th>Order ID</th><th>Customer</th><th>Product</th><th>Amount</th><th>Status</th></tr>
+<tr><td>#001</td><td>【entity-Ali Khan¦canonical_name=Ali Khan】</td><td>iPhone 17</td><td>Rs. 25000</td><td><span class="badge bg-success">Completed</span></td></tr>
+<tr><td>#002</td><td>Sara Ahmed</td><td>MacBook</td><td>Rs. 45000</td><td><span class="badge bg-warning">Pending</span></td></tr>
+<tr><td>#003</td><td>Ahmed Raza</td><td>Apple Watch</td><td>Rs. 15000</td><td><span class="badge bg-success">Completed</span></td></tr>
+</table>
+</div>
+</div>
+</div>
+<script>
+new Chart(document.getElementById('salesChart'), {type: 'bar', data: {labels: ['Jan','Feb','Mar','Apr','May','Jun'], datasets: [{label: 'Sales', data: [12000,19000,15000,25000,22000,30000], backgroundColor: '#0d6efd'}]}});
+</script>
+</body>
+</html>
