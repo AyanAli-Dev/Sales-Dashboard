@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Orders - Sales Dashboard</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body class="bg-light">
+<div class="d-flex">
+<div class="bg-dark text-white p-4" style="width:220px; min-height:100vh">
+<h3>📊 SalesDash</h3>
+<p><a href="index.html" class="text-white text-decoration-none">Dashboard</a></p>
+<p>Orders</p>
+<p>Products</p>
+<p>Customers</p>
+</div>
+<div class="flex-grow-1 p-4">
+<div class="d-flex justify-content-between">
+<h2>All Orders</h2>
+<input type="text" class="form-control w-25" placeholder="Search Order...">
+</div>
+<div class="card p-3 shadow mt-4">
+<table class="table">
+<tr><th>Order ID</th><th>Customer</th><th>Product</th><th>Date</th><th>Amount</th><th>Status</th></tr>
+<tr><td>#001</td><td>【entity-Ali Khan¦canonical_name=Ali Khan】</td><td>iPhone 17</td><td>12 Dec 2026</td><td>Rs. 25000</td><td><span class="badge bg-success">Completed</span></td></tr>
+<tr><td>#002</td><td>Sara Ahmed</td><td>MacBook Pro</td><td>11 Dec 2026</td><td>Rs. 45000</td><td><span class="badge bg-warning">Pending</span></td></tr>
+<tr><td>#003</td><td>Ahmed Raza</td><td>Apple Watch</td><td>10 Dec 2026</td><td>Rs. 15000</td><td><span class="badge bg-success">Completed</span></td></tr>
+<tr><td>#004</td><td>【entity-Ayesha Khan¦canonical_name=Ayesha Khan】</td><td>AirPods Pro</td><td>09 Dec 2026</td><td>Rs. 8000</td><td><span class="badge bg-danger">Cancelled</span></td></tr>
+<tr><td>#005</td><td>Bilal Ahmed</td><td>iPad</td><td>08 Dec 2026</td><td>Rs. 35000</td><td><span class="badge bg-success">Completed</span></td></tr>
+</table>
+</div>
+<div class="row mt-4">
+<div class="col-md-4"><div class="card p-3 text-center shadow"><h4>1,250</h4><p>Total Orders</p></div></div>
+<div class="col-md-4"><div class="card p-3 text-center shadow"><h4>980</h4><p>Completed</p></div></div>
+<div class="col-md-4"><div class="card p-3 text-center shadow"><h4>270</h4><p>Pending / Cancelled</p></div></div>
+</div>
+</div>
+</div>
+</body>
+</html>
