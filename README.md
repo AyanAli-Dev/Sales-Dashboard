@@ -13,6 +13,7 @@ Professional sales analytics dashboard for businesses. Shows total sales, revenu
 Python, Django, MySQL, HTML, CSS, JavaScript, Bootstrap, Chart.js
 
 ## Status
-🚧 Day 1 - Setup Completed - Bismillah
+## Status
+🚧 Day 1 - Setup Completed
 
 © 2026 Sales Dashboard - All Rights Reserved
