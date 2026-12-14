@@ -3,11 +3,10 @@
 Professional sales analytics dashboard for businesses. Shows total sales, revenue, orders and top products with live charts.
 
 ## Features
-- [ ] Dashboard - Total Sales, Revenue, Orders
-- [ ] Sales Chart - Month Wise Sales
-- [ ] Top Products - Konsa Product Zyada Bika
-- [ ] Orders Table - Saare Orders Ki List
-- [ ] Admin Panel
+- [x] Dashboard - Total Sales, Revenue, Orders
+- [x] Sales Chart - Month Wise Sales
+- [ ] Top Products
+- [ ] Orders Table
 
 ## Tech Used
 Python, Django, MySQL, HTML, CSS, JavaScript, Bootstrap, Chart.js
