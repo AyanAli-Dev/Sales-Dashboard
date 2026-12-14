@@ -7,9 +7,10 @@ Professional sales analytics dashboard for businesses. Shows total sales, revenu
 - [x] Orders Table - Saare Orders Ki List
 - [ ] Top Products
 - [ ] Admin Panel
+- [x] Top Products
 ## Tech Used
 Python, Django, MySQL, HTML, CSS, JavaScript, Bootstrap, Chart.js
 
 ## Status
-🚧 Day 3 - Orders Page Completed
+🚧 Day 4 - Products Page Completed
 © 2026 Sales Dashboard - All Rights Reserved
